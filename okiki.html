@@ -1,0 +1,118 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Impressions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="okiki.css">
+</head>
+<body>
+
+
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="#first">First Glance</a></li>
+      <li><a href="#smile">Her Smile</a></li>
+      <li><a href="#grace">Grace in Motion</a></li>
+      <li><a href="#strength">Quiet Strength</a></li>
+      <li><a href="#lasting">Lasting Impression</a></li>
+    </ul>
+  </nav>
+
+  <!-- Poetic Intro Section -->
+  <header class="intro-section">
+    <div class="intro-bg"></div>
+    <div class="intro-content">
+      <h1>To Someone Unforgettable</h1>
+      <p class="intro-poem">
+        In a world of fleeting moments,<br>
+        Some souls shine with a gentle light.<br>
+        This is for you—<br>
+        A gallery of memories,<br>
+        A tribute to the beauty you bring into my life.<br>
+        <span class="intro-heart">&#10084;&#65039;</span>
+      </p>
+    </div>
+  </header>
+
+  <!-- Picture 1 -->
+  <section id="first" class="reveal">
+    <div class="card">
+      <img src="IMG-20250918-WA0188.jpg" alt="First Glance">
+      <h2>The First Glance</h2>
+      <p>The first time I saw you, everything else seemed to blur into the background. It wasn’t only your beauty that caught my attention—it was something deeper, something rare. A quiet spark that made the moment unforgettable.</p>
+      <div class="caption">“The beginning of a memory.”</div>
+    </div>
+  </section>
+
+  <!-- Picture 2 -->
+  <section id="smile" class="reveal">
+    <div class="card">
+      <img src="IMG-20250918-WA0189.jpg" alt="Her Smile">
+      <h2>The Smile That Stayed</h2>
+      <p>Your smile wasn’t just a fleeting expression—it was a light that lingered, even after you had left. It was the kind of smile that stays in the heart, like a melody replaying long after the music fades.</p>
+      <div class="caption">“A smile that lingers in the heart.”</div>
+    </div>
+  </section>
+
+  <!-- Picture 3 -->
+  <section id="grace" class="reveal">
+    <div class="card">
+      <img src="IMG-20250918-WA0190.jpg" alt="Grace in Motion">
+      <h2>Grace in Motion</h2>
+      <p>There is elegance in every gesture you make—so natural, yet filled with meaning. The way you carry yourself feels like poetry in motion, turning ordinary seconds into timeless moments.</p>
+      <div class="caption">“Elegance in every moment.”</div>
+    </div>
+  </section>
+
+  <!-- Picture 4 -->
+  <section id="strength" class="reveal">
+    <div class="card">
+      <img src="IMG-20250918-WA0191.jpg" alt="Strength and Grace">
+      <h2>A Quiet Strength</h2>
+      <p>Beyond beauty, what shines through is the quiet strength you hold. You carry yourself with calmness and grace, like a steady flame that inspires and warms everyone around you.</p>
+      <div class="caption">“Strength wrapped in grace.”</div>
+    </div>
+  </section>
+
+  <!-- Picture 5 -->
+  <section id="lasting" class="reveal">
+    <div class="card">
+      <img src="IMG-20250918-WA0192.jpg" alt="Lasting Impression">
+      <h2>The Lasting Impression</h2>
+      <p>First impressions often fade, but with you, the impression only deepens. Every glance, every smile, every moment makes the memory brighter. You are unforgettable—and this is just a small tribute to the light you carry.</p>
+      <div class="caption">“An impression that lasts forever.”</div>
+    </div>
+  </section>
+
+
+  <footer class="site-footer">
+    <div>Made with <span style="color:#b478c8;">&#10084;&#65039;</span> for someone truly special &mdash; <span style="font-style:italic;">September 2025</span></div>
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll(".reveal");
+
+    function revealOnScroll() {
+      for (let i = 0; i < reveals.length; i++) {
+        let windowHeight = window.innerHeight;
+        let elementTop = reveals[i].getBoundingClientRect().top;
+        let elementVisible = 100;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add("active");
+        } else {
+          reveals[i].classList.remove("active");
+        }
+      }
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+
+</body>
+</html>
